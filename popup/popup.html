@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Status Saver Local</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="../icons/icon-48.png" alt="" width="36" height="36">
+    <div>
+      <h1>Status Saver Local</h1>
+      <p class="sub">for WhatsApp Web · 100% offline</p>
+    </div>
+  </header>
+
+  <button id="open-library" class="primary">Open viewed statuses</button>
+
+  <ol class="steps">
+    <li>Open <b>WhatsApp Web</b> and go to the <b>Status</b> tab.</li>
+    <li>View any photo or video status — it's kept automatically.</li>
+    <li>Click <b>Viewed statuses</b> (bottom-right) to preview and save.</li>
+  </ol>
+
+  <label class="row">
+    <span>Privacy mode <small class="muted">— blur chats on screen (Alt+Z)</small></span>
+    <input type="checkbox" id="privacy-on">
+  </label>
+
+  <label class="row">
+    <span>Keep statuses for</span>
+    <select id="expiry">
+      <option value="forever">Until you delete them</option>
+      <option value="7">7 days</option>
+      <option value="3">3 days</option>
+      <option value="1">1 day</option>
+    </select>
+  </label>
+
+  <p class="privacy">Everything stays on this computer. Nothing is uploaded — no account, no servers, no tracking, not even your IP. Chats are read only when you export one.</p>
+
+  <p class="legal">Free forever. Not affiliated with WhatsApp or Meta.</p>
+  <script src="popup.js"></script>
+</body>
+</html>
